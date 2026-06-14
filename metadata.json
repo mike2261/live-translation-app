@@ -1,0 +1,6 @@
+{
+  "name": "Live Translator",
+  "description": "Real-time conversation translation with face-to-face dual subtitle screen and offline support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

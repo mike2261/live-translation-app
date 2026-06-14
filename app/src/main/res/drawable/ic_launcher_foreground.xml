@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Bubble A: Electric Blue representing User A -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M31,24h36c4.4,0,8,3.6,8,8v16c0,4.4-3.6,8-8,8H44l-12,12V56c-4.4,0-8-3.6-8-8V32C24,27.6,27.6,24,31,24z" />
+
+    <!-- Bubble B: Emerald Green representing User B -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M77,40H41c-4.4,0-8,3.6-8,8v16c0,4.4,3.6,8,8,8h20l12,12V72c4.4,0,8-3.6,8-8V48C85,43.6,81.4,40,77,40z" />
+        
+    <!-- Double Horizontal translation arrows inside overlay -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M49,36l-4-4 4-4v3h12v2H49zm10,14l4,4-4,4v-3H47v-2h12z" />
+</vector>
